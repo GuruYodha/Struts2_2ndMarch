@@ -12,6 +12,7 @@
 <s:form action="login" method="post">
     <s:textfield name="username" label="Username" /><br><br>
     <s:password name="password" label="Password" /><br><br>
+    <s:textfield name="role" label="Role" /><br><br>
     <s:submit value="Login" />
     </s:form>
 </body>
